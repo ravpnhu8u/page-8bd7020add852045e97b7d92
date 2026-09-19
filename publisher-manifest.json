@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "7e4fedca84bf53c5e4abe2c4",
+  "owner": "ravpnhu8u",
+  "repo": "page-8bd7020add852045e97b7d92",
+  "title": "Dogess",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8bd7020add852045e97b7d92",
+      "a": "Dogess",
+      "b": "clash verge机场推荐",
+      "entity": "Dogess",
+      "brand": "Dogess",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "85f8e015a1facee00addc28fe3279e4ef61c72fb422f706d54df7facf144dcc7",
+      "content": {
+        "primary_entity": "Dogess",
+        "keyword1": "Dogess",
+        "keyword2": "clash verge机场推荐",
+        "content": {
+          "AI_DESCRIPTION": "，Dogess 提供基础版、旗舰版和团队版三档海外加速方案，月付 ¥15 起，年付可省两个月费用。基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 流量支持 5 台设备，团队版每月 1000GB 流量支持 20 台设备。用户根据设备数量、流量需求和预算选择合适套餐，再按客户端文档完成订阅配置即可。",
+          "AI_HERO_SUBTITLE": "Dogess 三档套餐匹配不同设备需求",
+          "AI_HERO_INTRO": "Dogess 为需要稳定访问海外服务的用户提供基础版、旗舰版和团队版三档加速套餐，覆盖个人到小型团队的用量。月付灵活、年付更省，按设备数量和流量上限选择即可。",
+          "AI_VISUAL_TITLE": "Dogess 海外加速套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "年付方案省下两个月费用",
+          "AI_HIGHLIGHT_3": "按设备数与流量灵活选择",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路品质三个维度选择 Dogess 套餐，匹配日常使用场景。",
+          "AI_FEATURES_TITLE": "套餐维度与选择要点",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合轻度浏览与影音，旗舰版每月 300GB 适合多设备日常使用，团队版每月 1000GB 适合多人共享。",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。手机、电脑和平板可按需分配设备名额。",
+          "AI_FEATURE_TITLE_3": "按周期付费更省",
+          "AI_FEATURE_TEXT_3": "月付方案灵活，年付方案价格更低：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期使用者。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同操作系统有对应的客户端选择，安装后导入订阅即可使用。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，旗舰版含 IPLC 专线与优先工单支持。根据设备数量、流量和线路需求选择合适档位。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_GUIDE_INTRO": "从选择套餐到完成配置，三步即可开始使用 Dogess。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量、每月流量和预算，在基础版、旗舰版和团队版中选择一档，确认月付或年付周期。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认需要加速的设备操作系统与客户端类型，了解套餐内支持的在线设备数量上限。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端的文档指引导入订阅信息，完成后在设备上连接节点即可开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选择适合的 Dogess 套餐",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求选好档位，参照客户端文档完成订阅配置，即可体验 Dogess 海外加速。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "如何导入订阅链接？",
+          "AI_FAQ_ANSWER_1": "在对应客户端中找到订阅或配置导入入口，粘贴购买后生成的订阅地址，保存后更新节点列表。不同客户端按钮位置略有差异，可参考所装客户端的说明文档。",
+          "AI_FAQ_QUESTION_2": "三档套餐的设备数怎么算？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版5台，团队版20台。设备数按同时连接计算，手机、电脑与平板各占一个名额。路由器全局代理下所有连入设备会共用同一额度。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按月续费，灵活性更高；年付一次性支付，基础版¥150/年、旗舰版¥350/年、团队版¥850/年，折算月均成本更低，适合确定长期使用的用户。",
+          "AI_FAQ_QUESTION_4": "旗舰版的IPLC专线适合做什么？",
+          "AI_FAQ_ANSWER_4": "IPLC专线针对游戏加速优化，延迟与抖动表现更稳定，适合实时对战与高清流媒体。团队版则提供VIP高带宽节点与企业定制路由，适合多人协作场景。",
+          "AI_FAQ_QUESTION_5": "可以中途更换套餐吗？",
+          "AI_FAQ_ANSWER_5": "可以按实际使用情况调整档位。设备增加或流量不足时，从基础版升级到旗舰版或团队版；升级后按新套餐的设备数与流量额度使用，具体生效方式以购买时页面说明为准。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "e7b7c72c36e599ed53ffc0539055d63e77e080eaa02c525786f7798f12eb804b",
+    "sitemap.xml": "6911affaa16cdeaad1837e82522237ba5d626cff1a4eaa104c45a76fda05d65e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "8970ada0b834ec29bdc4ae6e73000993e22fc5dff82eb922d9ff44553c6abead"
+}
